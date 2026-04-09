@@ -1,3 +1,5 @@
+const constantes  = require("../../__test__/service/constantes");
+
 class ServicoEmprestimo {
     static autorizarEmprestimo(usuario, livro) {
         return this.validarUsuario(usuario) && this.validarLivro(livro);
@@ -12,11 +14,11 @@ class ServicoEmprestimo {
             return false;
         }
 
-        if (usuario.emprestimosAtivos >= 3) {
+        if (usuario.emprestimosAtivos >= constantes.EMPRESTIMOS_ATIVOS) {
             return false;
         }
 
-        if (usuario.multaPendente > 50.00) {
+        if (usuario.multaPendente > constantes.MULTA_PENDENTE) {
             return false;
         }
 

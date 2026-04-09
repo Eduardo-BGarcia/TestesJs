@@ -1,0 +1,18 @@
+[
+    {
+        "descricao": "CT-001-Usuario e Livro validos",
+        "ativo": true,
+        "emprestimosAtivos": 0, 
+        "multaPendente": 0,
+        "livro": true,
+        "saida": true
+    },
+    {
+        "descricao": "CT-002-Livro disponível",
+        "ativo": true,
+        "emprestimosAtivos": 0,
+        "multaPendente": 0,
+        "livro": false,
+        "saida": false
+    }
+]
